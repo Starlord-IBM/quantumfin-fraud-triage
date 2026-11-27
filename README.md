@@ -9,6 +9,10 @@
 
 Payment operators need to surface fraud while limiting reviews of legitimate payments. QuantumFin tests a three-qubit quantum kernel and two classical RBF baselines on actual fraud labels from anonymized ULB–Worldline card transactions. The prototype prioritizes an analyst queue and does not make payment-blocking decisions.
 
+## Demo Video - https://drive.google.com/file/d/1l7U6ANsxUwtgUTlBQAxs1Ntbz30gsVXq/view?usp=share_link
+
+## PPT - https://docs.google.com/presentation/d/1vbQ5_-UWnX_wbDC1U982EO0oWgmt7w2A/edit?usp=sharing&ouid=114554787785238013674&rtpof=true&sd=true
+
 ## Results
 
 The held-out window contained **56,962 payments and 75 frauds**. At 1% review capacity, both matched models flagged **65 of 75** frauds, with 504 legitimate payments also flagged by each model. At 0.1% capacity, the matched RBF model flagged **46 of 75** frauds and the QSVM flagged **28 of 75**. The RBF ranked fraud more effectively when analysts could investigate fewer cases.
