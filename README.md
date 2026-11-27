@@ -2,6 +2,11 @@
 
 **Qiskit Fall Fest 2026 · Financial Inclusion & Resilient Markets · Option A**
 
+**Team BioQub**
+
+- Bhargav P Raj · [Bhargav.Raj2@ibm.com](mailto:Bhargav.Raj2@ibm.com)
+- Jasir Vanduthodi · [Jasir.V@ibm.com](mailto:Jasir.V@ibm.com)
+
 Payment operators need to surface fraud while limiting reviews of legitimate payments. QuantumFin tests a three-qubit quantum kernel and two classical RBF baselines on actual fraud labels from anonymized ULB–Worldline card transactions. The prototype prioritizes an analyst queue and does not make payment-blocking decisions.
 
 ## Results
