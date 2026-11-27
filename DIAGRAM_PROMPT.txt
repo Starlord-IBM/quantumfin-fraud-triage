@@ -1,9 +1,0 @@
-Create one editable 16:9 slide titled “How QuantumFin tests fraud triage”. Use a warm white background, navy text, teal for the classical path, and orange for the quantum path. Use labeled rectangles, thin directional arrows, and enough space for text to read on a projected screen. Keep these labels and connections.
-
-Across the top, show “Anonymized ULB–Worldline card payments” → “Chronological train / validation / test” → “Train-fitted feature selection + 3-component PCA”.
-
-From PCA, split into two aligned branches. Upper branch: “Classical RBF kernel” → “RBF-SVM scores”. Lower branch: “3-qubit ZZ feature map” → “Ideal fidelity kernel” → “QSVM scores”. Merge both branches into “Rank alerts within the same review budget”.
-
-From “3-qubit ZZ feature map” add a dotted arrow to a box labeled “IBM Quantum Runtime · SamplerV2”. Follow it with “32 kernel entries + 8 readout calibration circuits” → “Kernel error before and after readout correction”. Label this side branch “Circuit audit” and keep it visually distinct from the classification outputs.
-
-Add a short footer: “The held-out fraud benchmark uses ideal statevectors for the QSVM. The QPU measures a sample of kernel entries.” Never put a job ID, backend name, or device result in the diagram until it comes from a completed IBM job.
